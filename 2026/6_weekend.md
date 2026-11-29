@@ -1,3 +1,17 @@
+## 29.11.
+
+1. Squats
+   - 3 x 5 x 110kg
+2. Lunges
+   - 3 x 10 per leg x 40kg
+3. Leg extensions
+   - 3 x ~16 x 82kg
+4. Dead bug with alternating legs
+   - 3 x 10 per leg x 10kg
+5. Stretching
+   - laying quads stretch: 2 x 30" per leg
+   - leg over leg glute stretch: 2 x 30" per leg
+
 ## 28.11.
 
 1. Deadlift
