@@ -1,3 +1,15 @@
+## 2.12.
+
+1. Bench press
+   - 3 x 15 x 40kg
+2. Peck deck
+   - 4 x ~10 x 50kg
+3. Lateral raises
+   - 3 x 12 x 10kg
+4. Stretching
+   - chest stretch against wall: 2 x 30" per arm
+   - elbow over head stretch: 2 x 30" per arm
+
 ## 25.11.
 
 1. Squats
