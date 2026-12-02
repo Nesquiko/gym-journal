@@ -1,3 +1,18 @@
+## 30.11.
+
+1. Squats
+   - 1 x 120kg
+2. Barberll rows
+   - 3 x 8 x 65kg
+3. Close grip lat pulldowns
+   - 3 x 8 x 70kg
+4. Machine calf extensions
+   - 3 x ~18 x 80kg
+5. Stretching
+   - leg over leg glute stretch: 2 x 30" per leg
+   - elbow over head stretch: 2 x 30" per arm
+   - straight arms behind head against wall stretch: 3 x 30"
+
 ## 23.11.
 
 1. Squats
