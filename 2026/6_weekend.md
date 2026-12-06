@@ -1,3 +1,15 @@
+## 6.12.
+
+1. Deadlift
+   - 3 x 7 x 110kg
+2. Pullups
+   - 3 x 7 x 12.5kg
+3. One arm machine rows
+   - 3 x ~10 per arm x 40kg
+4. Stretching
+   - elbow over head stretch: 2 x 30" per arm
+   - leg over leg glute stretch: 2 x 30" per leg
+
 ## 5.12.
 
 1. Squats
