@@ -1,3 +1,17 @@
+## 5.12.
+
+1. Squats
+   - 3 x 6 x 110kg
+2. Lunges
+   - 3 x 10 per leg x 40kg
+3. Leg extensions
+   - 3 x ~10 x 95, 104, 106kg
+4. Seated calf raises
+   - 3 x ~10 x 50kg
+5. Stretching
+   - standing quads stretch: 2 x 30" per leg
+   - leg over leg glute stretch: 2 x 30" per leg
+
 ## 29.11.
 
 1. Squats
