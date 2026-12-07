@@ -1,3 +1,18 @@
+## 7.12.
+
+1. Isometric squat push
+   - 3 x 3 x 5"
+2. Pin squats
+   - 3 x 6 x 160kg
+3. Box jumps
+   - 3 x 5
+4. Machine calf extensions
+   - 3 x ~18 x 90kg
+5. Stretching
+   - standing quads stretch: 2 x 30" per leg
+   - calf stretch against wall: 2 x 30" per calf
+   - laying hamstring stretch: 2 x 30" per leg
+
 ## 30.11.
 
 1. Squats
