@@ -1,3 +1,17 @@
+## 12.12.
+
+1. Squats
+   - 3 x 5 x 115kg
+2. Lunges
+   - 3 x 8 per leg x 50kg
+3. Leg extensions
+   - 3 x 14-18 x 95
+4. Seated calf raises
+   - 3 x ~10 x 50kg
+5. Stretching
+   - standing quads stretch: 2 x 30" per leg
+   - leg over leg glute stretch: 2 x 30" per leg
+
 ## 6.12.
 
 1. Deadlift
