@@ -1,3 +1,12 @@
+## 13.12.
+
+1. Deadlift
+   - 3 x 5 x 115kg
+2. Pullups
+   - 3 x 7 x 12.5kg
+3. One arm machine rows
+   - 3 x 10 per arm x 40kg
+
 ## 12.12.
 
 1. Squats
