@@ -1,3 +1,15 @@
+## 14.12.
+
+1. Bench press
+   - 3 x 10 x 50kg
+2. Peck deck
+   - 3 x 10 x 54kg
+3. Lateral raises
+   - 3 x 10 x 12kg in each hand
+4. Stretching
+   - chest stretch against wall: 2 x 30" per arm
+   - elbow over head stretch: 2 x 30" per arm
+
 ## 7.12.
 
 1. Isometric squat push
